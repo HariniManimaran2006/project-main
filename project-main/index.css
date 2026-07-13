@@ -1,0 +1,70 @@
+h1{
+    color: #81d5f7;
+    font:  italic, 36px;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 50px;
+}
+H2{
+    color: #6949db;
+    font:  Kunstler Script, 24px;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+p{
+    color: #6949db;
+    font:  Kunstler Script, 18px;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+.img-row {
+  display: flex;
+  gap: 50px; /* space between images */
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.img-row img {
+  margin-top: 30px;
+  width: 150px;
+  height: 150px;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}p{
+    color: #050505;
+    font:  Kunstler Script, 18px;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.contact {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f5f7fa;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.contact a {
+  color: #0077ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}

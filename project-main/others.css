@@ -1,0 +1,47 @@
+h1 {
+  text-align: center;
+  margin-top: 50px;
+  color: #0077ff;
+  font-size: 28px;
+  margin-top: 50px;
+}
+/* Section Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+  margin-top: 50px;
+}
+
+/* Skills List Container */
+ul {
+  list-style: none;
+  max-width: 400px;
+  margin: auto;
+  padding: 0;
+  margin-top: 50px;
+}
+
+/* Each Item */
+ul li {
+  background: #ffffff;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+/* Hover Effect 🔥 */
+ul li:hover {
+  transform: translateX(10px);
+  background: #f0f7ff;
+}
+
+/* Add Icon Before Text */
+ul li::before {
+  content: "✔ ";
+  color: #0077ff;
+  font-weight: bold;
+}
